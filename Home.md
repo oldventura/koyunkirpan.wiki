@@ -1,2 +1,1 @@
-Welcome to the koyunkirpan wiki!  
-Check the following pages for documentation.
+Welcome to the koyunkirpan wiki!
